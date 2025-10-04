@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Counter</title>
+  <style type="text/css" media="all">
+    body {
+      counter-reset: judul;
+    }
+    
+    h1 {
+      counter-increment: judul;
+      counter-reset: subjudul;
+    }
+    
+    h2 {
+      counter-increment: subjudul;
+    }
+    
+    h1::before {
+      content: counter(judul) ". ";
+    }
+    
+    h2:before {
+      content: counter(judul) "." counter(subjudul) ". ";
+    }
+  </style>
+</head>
+<body>
+  <h1>ini judul</h1>
+  <h2>ini sub judul</h2>
+  <h2>ini sub judul</h2>
+  <h1>ini judul</h1>
+  <h2>ini sub judul</h2>
+  <h2>ini sub judul</h2>
+  <h2>ini sub judul</h2>
+  <h1>ini judul</h1>
+  <h2>ini sub judul</h2>
+  <h2>ini sub judul</h2>
+  <h2>ini sub judul</h2>
+  <h2>ini sub judul</h2>
+  <h1>ini judul</h1>
+  <h2>ini sub judul</h2>
+  <h2>ini sub judul</h2>
+  <h1>ini judul</h1>
+  <h2>ini sub judul</h2>
+  <h2>ini sub judul</h2>
+</body>
+</html>
